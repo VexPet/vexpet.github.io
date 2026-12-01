@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Get Vex — VexPet</title>
+  <meta name="description" content="Download Vex, a small desktop and phone pet. One-tap install for Android and Windows.">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta property="og:title" content="Get Vex — VexPet">
+  <meta property="og:description" content="A small desktop and phone pet. Easy install for Android and Windows.">
+  <meta property="og:url" content="https://vexpet.github.io/">
+  <meta property="og:image" content="https://vexpet.github.io/images/qr-framed.png">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <style>
+    :root {
+      --bg: #0a0a0a;
+      --green: #33ff66;
+      --muted: #147a38;
+      --text: #ecffec;
+      --dim: #96bea0;
+      --card: #121612;
+      --warn: #ffd650;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.45;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 28px 20px 64px; }
+    header { text-align: center; padding: 12px 0 8px; }
+    .brand { color: var(--green); font-weight: 800; letter-spacing: 0.08em; font-size: 0.95rem; text-transform: uppercase; }
+    h1 { font-size: 2.4rem; margin: 8px 0 6px; color: var(--green); }
+    .lede { color: var(--dim); font-size: 1.15rem; margin: 0 auto 28px; max-width: 36em; }
+    .buttons { display: flex; flex-direction: column; gap: 14px; margin: 8px 0 32px; }
+    .btn {
+      display: flex; align-items: center; justify-content: center; text-align: center;
+      min-height: 88px; padding: 18px 20px; border-radius: 22px;
+      font-size: 1.45rem; font-weight: 800; text-decoration: none;
+      border: 3px solid transparent; transition: transform 0.12s ease, box-shadow 0.12s ease;
+    }
+    .btn-android { background: var(--green); color: #07210d; }
+    .btn-windows { background: #102616; color: var(--green); border-color: var(--green); }
+    .btn:hover, .btn:focus { transform: translateY(-1px); box-shadow: 0 0 0 4px rgba(51,255,102,0.25); }
+    body.prefer-android .btn-android,
+    body.prefer-windows .btn-windows {
+      box-shadow: 0 0 0 5px rgba(51,255,102,0.45);
+      transform: scale(1.02);
+    }
+    body.prefer-android .btn-windows,
+    body.prefer-windows .btn-android { opacity: 0.78; }
+    .hint { text-align: center; color: var(--dim); margin: -16px 0 28px; font-size: 0.95rem; }
+    h2 { color: var(--green); font-size: 1.5rem; margin: 36px 0 12px; }
+    .steps { display: flex; flex-direction: column; gap: 16px; }
+    figure { margin: 0; background: var(--card); border: 1px solid #1c3a22; border-radius: 18px; overflow: hidden; }
+    figure img { display: block; width: 100%; height: auto; }
+    figcaption { padding: 12px 16px 16px; color: var(--text); font-size: 1.05rem; }
+    .note {
+      margin: 16px 0 0; padding: 14px 16px; border: 1px solid var(--warn);
+      border-radius: 14px; color: var(--warn); background: #1a1608; font-size: 0.98rem;
+    }
+    .share { text-align: center; margin: 48px 0 16px; }
+    .share img {
+      width: min(280px, 70vw); height: auto; background: #fff;
+      padding: 12px; border-radius: 16px;
+    }
+    .share p { color: var(--dim); margin: 12px 0 0; }
+    footer { margin-top: 40px; color: var(--dim); font-size: 0.9rem; text-align: center; }
+    footer a { color: var(--green); }
+    .alt { margin-top: 10px; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">VexPet</div>
+      <h1>Get Vex</h1>
+      <p class="lede">Vex is a small pet for your phone or Windows PC. No account. One file. Follow the pictures.</p>
+    </header>
+
+    <div class="buttons">
+      <a class="btn btn-android" id="btn-android"
+         href="https://github.com/VexPet/vex-android/releases/latest/download/Vex-android.apk">
+        Get Vex for Android
+      </a>
+      <a class="btn btn-windows" id="btn-windows"
+         href="https://github.com/VexPet/vex-windows/releases/latest/download/Vex-Setup.exe">
+        Get Vex for Windows
+      </a>
+    </div>
+    <p class="hint" id="device-hint"></p>
+
+    <h2 id="android">Install on Android</h2>
+    <div class="steps">
+      <figure>
+        <img src="images/android-1.png" width="1080" height="720" alt="Step 1: a phone showing a big Download button">
+        <figcaption>1. Tap <strong>Download</strong> on the green “Get Vex for Android” button above.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/android-2.png" width="1080" height="720" alt="Step 2: tap the downloaded Vex-android.apk file">
+        <figcaption>2. Tap the file named <strong>Vex-android.apk</strong>.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/android-3.png" width="1080" height="720" alt="Step 3: tap Settings and turn on Allow from this source">
+        <figcaption>3. Tap <strong>Settings</strong>, then turn on <strong>Allow from this source</strong>.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/android-4.png" width="1080" height="720" alt="Step 4: tap Install">
+        <figcaption>4. Tap <strong>Install</strong>. When it finishes, you can open Vex.</figcaption>
+      </figure>
+    </div>
+    <p class="note">If you see Play Protect or “unknown app”, tap <strong>More details</strong>, then <strong>Install anyway</strong>. On some Samsung phones, also check that Auto Blocker is off for this install.</p>
+
+    <h2 id="windows">Install on Windows</h2>
+    <div class="steps">
+      <figure>
+        <img src="images/windows-1.png" width="1080" height="720" alt="Step 1: click Get Vex for Windows to download Vex-Setup.exe">
+        <figcaption>1. On a Windows PC, click <strong>Get Vex for Windows</strong>. That saves <strong>Vex-Setup.exe</strong>.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/windows-2.png" width="1080" height="720" alt="Step 2: Windows protected your PC, click More info, then Run anyway">
+        <figcaption>2. Open the file. If you see <strong>Windows protected your PC</strong>, click <strong>More info</strong>, then <strong>Run anyway</strong>. This is normal because the setup is not code-signed.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/windows-3.png" width="1080" height="720" alt="Step 3: installer welcome page with Next and Install">
+        <figcaption>3. Click <strong>Next</strong>, then <strong>Install</strong>. You do not need an administrator password. Vex installs just for you.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/windows-4.png" width="1080" height="720" alt="Step 4: a Vex shortcut on the desktop">
+        <figcaption>4. Vex starts, and adds a shortcut on your Desktop and in the Start Menu.</figcaption>
+      </figure>
+    </div>
+    <p class="note">Vex-Setup.exe is for 64-bit Windows 10 or 11. Python is included. Your memories stay on this PC if you uninstall. PC control starts off until you turn it on in Settings.</p>
+    <p class="alt">Prefer a zip instead? <a href="https://github.com/VexPet/vex-windows/releases/latest/download/Vex-windows.zip">Download Vex-windows.zip</a> (you will need to install Python yourself).</p>
+
+    <div class="share">
+      <img src="images/qr.png" width="560" height="560" alt="QR code that opens this page, https://vexpet.github.io">
+      <p>Scan this code to open this page on a phone.</p>
+    </div>
+
+    <footer>
+      <p>Made by <a href="https://github.com/VexPet">VexPet</a> · Source: <a href="https://github.com/VexPet/vex-android">Android</a> · <a href="https://github.com/VexPet/vex-windows">Windows</a></p>
+    </footer>
+  </div>
+  <script>
+    (function () {
+      var ua = navigator.userAgent || "";
+      var hint = document.getElementById("device-hint");
+      if (/Android/i.test(ua)) {
+        document.body.classList.add("prefer-android");
+        if (hint) hint.textContent = "This looks like an Android phone. Use the green button above.";
+      } else if (/Windows/i.test(ua)) {
+        document.body.classList.add("prefer-windows");
+        if (hint) hint.textContent = "This looks like a Windows PC. Use Get Vex for Windows above.";
+      } else if (hint) {
+        hint.textContent = "Pick Android or Windows. The picture steps are just below.";
+      }
+    })();
+  </script>
+</body>
+</html>
